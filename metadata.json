@@ -1,0 +1,6 @@
+{
+  "name": "Neo-India 2050",
+  "description": "An interactive futuristic Indian tactical battle simulator set in the year 2050 with cyber-rickshaws, neon-light dhabas, high-tech mahals, and Indian heroes Karan and Mira.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
